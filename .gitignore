@@ -1,0 +1,7 @@
+unsloth_env/
+outputs/
+unsloth_compiled_cache/
+__pycache__/
+wandb/
+*.pyc
+.env
